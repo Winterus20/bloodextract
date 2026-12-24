@@ -1,0 +1,29 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "bloodhtml"
+      url: "https://github.com/Winterus20/bloodhtml.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "ddda257738d2840df3ad1ff0e4530f721d08cdcb"
+      hash: "blake3:4eea24ec4bb4d91b4dd3338f6cc972f5763d503ba7ff8c88e8f15bc8ae1f98e6"
+      deps: ["bloodtext"]
+    }
+    LockedDep {
+      name: "bloodjson"
+      url: "https://github.com/Winterus20/bloodjson.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "de3c15677ceb87c9ba0da8b8292bb1aeeaecc4c5"
+      hash: "blake3:62dbd0d2f24135fd5367251e8c490b80246060738884864cb6fd9a2ecb7729e6"
+    }
+    LockedDep {
+      name: "bloodtext"
+      url: "https://github.com/Winterus20/bloodtext.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "8d91c96bc777602234dcdcde6e580c2a9cc9c9be"
+      hash: "blake3:d554e59d548109e404a721f4ac5e14ffea0c8e9bbf07d64415be1074009992ca"
+    }
+  ]
+}

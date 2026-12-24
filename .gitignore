@@ -1,0 +1,8 @@
+.blood/
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/

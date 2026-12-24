@@ -1,0 +1,19 @@
+Package {
+    name: "bloodextract"
+    version: "0.1.0"
+    toolchain: "0.0.22"
+    deps: [
+        Dep {
+            name: "bloodtext"
+            source: .Git { url: "https://github.com/Winterus20/bloodtext.git", tag: "v0.1.0" }
+        }
+        Dep {
+            name: "bloodjson"
+            source: .Git { url: "https://github.com/Winterus20/bloodjson.git", tag: "v0.1.0" }
+        }
+        Dep {
+            name: "bloodhtml"
+            source: .Git { url: "https://github.com/Winterus20/bloodhtml.git", tag: "v0.1.0" }
+        }
+    ]
+}
